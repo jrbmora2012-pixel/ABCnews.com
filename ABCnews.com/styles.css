@@ -1,0 +1,59 @@
+body {
+    background-color: rgb(31, 31, 31);
+}
+h1{
+    color: rgb(193, 202, 255);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+h4 {
+    color:cornsilk;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+
+}
+h5 {
+    color:rgb(196, 200, 255);
+    font-family:cursive
+}
+h6 {
+    color: gold;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+}
+
+.circle-avatar {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid black;
+  display: block;
+  margin: 20px auto;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.circle-avatar:hover {
+  transform: scale(1.05);
+}
+.money-btn {
+  display: block;
+  margin: 25px auto;
+  padding: 14px 28px;
+  font-size: 18px;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+  color: white;
+  background: #1c7537;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.money-btn:hover {
+  transform: translateY(-3px) scale(1.03);
+}
+
+.money-btn:active {
+  transform: translateY(1px) scale(0.98);
+}
